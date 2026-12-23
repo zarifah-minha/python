@@ -74,8 +74,6 @@ def topwin():
                     "Please enter numbers greater than zero."
                 )
                 return
- 
-            # PART 4: Use floor division and modulo
             complete_days = total_pages // pages_per_day
             remaining_pages = total_pages % pages_per_day
 
